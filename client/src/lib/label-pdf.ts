@@ -156,7 +156,7 @@ const loadLogo = () => {
     const image = new Image();
     image.onload = () => resolve(image);
     image.onerror = () => resolve(null);
-    image.src = "/lks-logo.png";
+    image.src = "/lks-delivery-logo-20261209.png";
     if (image.complete) resolve(image.naturalWidth > 0 ? image : null);
   });
 
