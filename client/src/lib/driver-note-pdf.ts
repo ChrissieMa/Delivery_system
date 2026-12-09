@@ -99,7 +99,7 @@ const loadLogo = () => {
     image.onload = () => resolve(image);
     // A missing logo must never stop the customer's labels from being made.
     image.onerror = () => resolve(null);
-    image.src = "/lks-logo.png";
+    image.src = "/lks-delivery-logo-20261209.png";
 
     if (image.complete) {
       resolve(image.naturalWidth > 0 ? image : null);

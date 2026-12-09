@@ -144,8 +144,8 @@ export default function CustomerInvoice() {
         <div className="invoice-header">
           <div className="invoice-logo">
             <img
-              src="https://d2xsxph8kpxj0f.cloudfront.net/310519663253730031/dEsUrrvecqqFg5CteTMEZc/LKSnewLOGO透明2023_2674f8ba.png"
-              style={{ width: '100%', height: 'auto' }}
+              src="/lks-document-logo-20261209.png"
+              style={{ width: '100%', height: '74px', objectFit: 'cover' }}
               alt="LKS Logo"
               crossOrigin="anonymous"
             />

@@ -114,9 +114,9 @@ export default function InvoicePrint() {
               <tr>
                 <td style={{ width: '50%', verticalAlign: 'top' }}>
                   <img 
-                    src="/lks-logo.png" 
+                    src="/lks-document-logo-20261209.png"
                     alt="LKS Display Box" 
-                    style={{ height: '50px', marginBottom: '8px' }}
+                    style={{ width: '100px', height: '67px', objectFit: 'cover', marginBottom: '8px' }}
                   />
                   <div style={{ fontSize: '10px', lineHeight: '1.4' }}>
                     <div>香港九龍觀塘成業街7號寧晉中心35樓G1室</div>

@@ -9,7 +9,7 @@ export default function DeliveryLabelCard({ label }: { label: any }) {
   return (
     <div className={`lks-label page-break ${density}`}>
       <header className="label-header">
-        <img src="/lks-logo.png" alt="LKS Display Box" />
+        <img src="/lks-delivery-logo-20261209.png" alt="LKS Display Box" />
         <div className="label-heading">
           <div className="brand">LKS DISPLAY BOX</div>
           <div className="subtitle">Package Detail</div>
